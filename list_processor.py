@@ -1,5 +1,5 @@
 # list_processor.py
-
+#Звичайний процесор для роботи зі списками
 def calculate_sum(data_list):
     """Обчислює суму всіх елементів у списку."""
     return sum(data_list)
